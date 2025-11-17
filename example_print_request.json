@@ -1,0 +1,40 @@
+{
+  "command": "print",
+  "receipt": {
+    "organisationName": "My Custom Restaurant",
+    "adresse1": "123 Main Street",
+    "adresse2": "City, State 12345",
+    "phone1": "(555) 123-4567",
+    "phone2": "(555) 987-6543",
+    "rccm": "RC123456789",
+    "idOrganisation": "ORG001",
+    "numeroImpot": "IMP987654321",
+    "logoPath": "images/logo.png",
+    "tableName": "Table 5",
+    "date": "2024-12-01T10:30:00",
+    "time": "2024-12-01T10:30:00",
+    "items": [
+      {
+        "productName": "Coffee - Large",
+        "price": 3.50,
+        "qte": 2,
+        "total": 7.00
+      },
+      {
+        "productName": "Sandwich - Turkey",
+        "price": 8.99,
+        "qte": 1,
+        "total": 8.99
+      },
+      {
+        "productName": "Cookie - Chocolate Chip",
+        "price": 1.25,
+        "qte": 3,
+        "total": 3.75
+      }
+    ],
+    "total": 19.74,
+    "netTotal": 19.74,
+    "thanksMessage": "Thank you for your business! Come again soon!"
+  }
+}

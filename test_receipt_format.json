@@ -1,0 +1,28 @@
+{
+  "command": "print",
+  "receipt": {
+    "organisationName": "B RESTAURANT CHEZ JESSICA",
+    "adresse1": "611b av.deschutes",
+    "adresse2": "lubumbashi.RDC",
+    "phone1": "+243 811400523",
+    "phone2": "+243 998554300",
+    "rccm": "P16-A-4666",
+    "idOrganisation": "6-93-N41266",
+    "numeroImpot": "A2423042Y",
+    "logoPath": "PrintingEpson/images/logo.png",
+    "tableName": "1",
+    "date": "2025-02-10T12:15:00",
+    "time": "2025-02-10T12:15:00",
+    "items": [
+      {
+        "productName": "CANADIEN",
+        "price": 3000,
+        "qte": 1,
+        "total": 3000.00
+      }
+    ],
+    "total": 3000.00,
+    "netTotal": 3000.00,
+    "thanksMessage": "PAYEMENT mpesa 08000436514"
+  }
+}

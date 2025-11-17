@@ -1,0 +1,34 @@
+{
+  "command": "print",
+  "receipt": {
+    "organisationName": "Restaurant Le Gourmet",
+    "adresse1": "123 Avenue des Champs-Élysées",
+    "adresse2": "75008 Paris, France",
+    "phone1": "+33 1 42 86 83 26",
+    "phone2": "+33 1 42 86 83 27",
+    "rccm": "RC123456789",
+    "idOrganisation": "ORG001",
+    "numeroImpot": "IMP987654321",
+    "logoPath": "images/logo.png",
+    "tableName": "Table 12",
+    "date": "2024-12-15T14:30:00",
+    "time": "2024-12-15T14:30:00",
+    "items": [
+      {
+        "productName": "Café Expresso",
+        "price": 2.50,
+        "qte": 2,
+        "total": 5.00
+      },
+      {
+        "productName": "Croissant au Beurre",
+        "price": 1.80,
+        "qte": 3,
+        "total": 5.40
+      }
+    ],
+    "total": 10.40,
+    "netTotal": 10.40,
+    "thanksMessage": "Merci pour votre visite! À bientôt!"
+  }
+}
